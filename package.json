@@ -1,0 +1,19 @@
+{
+  "name": "disease-symptom-prediction",
+  "version": "1.0.0",
+  "description": "disease symptom dataset project for collage",
+  "license": "ISC",
+  "author": "mustafa ziaa",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "cors": "^2.8.6",
+    "csv-parser": "^3.2.0",
+    "express": "^5.2.1",
+    "google-translate-api-x": "^10.7.2"
+  }
+}

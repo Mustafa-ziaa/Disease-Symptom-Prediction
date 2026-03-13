@@ -1,0 +1,13 @@
+[
+  "anxiety and nervousness",
+  "shortness of breath",
+  "depressive or psychotic symptoms",
+  "chest tightness",
+  "palpitations",
+  "irregular heartbeat",
+  "breathing fast",
+  "dizziness",
+  "insomnia",
+  "depression",
+  "abnormal involuntary movements"
+]
